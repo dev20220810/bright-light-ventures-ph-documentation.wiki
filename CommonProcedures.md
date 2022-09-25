@@ -1,5 +1,9 @@
 # How to sign up your email account
 
+**Caution!---Truckers will not need to implement this procedure since the system will always provide OTP; One Time Password through email to automatically log in the system in each transaction. At the backend of the system each trucker's email account will be registered automatically at the timing of the very initial transaction.*
+
+**Memo---If you are the trucker and forget the first OTP, you can reset the OTP registered in our users table by implementing Reset Password Procedure.*
+
 1. Click hyperlink above Login Form: [If you are a new user, sign up first](https://test.brightlightventuresph.com/sign_up) .
 
 2. Fill up all of the fields in the Sign-up form with correct values;
