@@ -1,9 +1,49 @@
-# User Manual
+# User Manual *For Test environment only(The subdomain is test.brightlightventuresph.com)
 
 ## Entire System Flow
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/main/Untitled%20Diagram.drawio.svg)
 
-[Interactive FlowChart](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R7Zpbd9soEIB%2FjR%2BdI%2Btm5zHObVs72ewmaZqnPUTCFmskFITsuL%2B%2BIIFkjG9pHV968pKIAQ0wMx8Mwg3nPH67piCNbkgIccO2wreGc9Gw7fZpi%2F8Vgmkp8B2%2FFAwpCktRqxbcox9QCi0pzVEIM60hIwQzlOrCgCQJDJgmA5SSid5sQLDeawqG0BDcBwCb0icUsqiUdux2Lf8LomGkem75p2VNDFRjOZMsAiGZzIicy4ZzTglh5VP8dg6xsJ2yy9OX6RPuj%2Fzrr%2F9kr%2BCx23u4%2FdYslV2955VqChQm7JdV095Nb3w2Gtm9Lnt8fvReez5XLSc7BjiXBpOTZVNlQRhyg8oioSwiQ5IAfFlLu5TkSQhFPxYv1W36hKRc2OLC%2FyFjUxkdIGeEiyIWY1kLk%2FBM%2BJoXXzAJRqXoCmEsdVa2F603NIc0W0ZyGsBVNnBlWAI6hGxVw07ZUBhkJrikua8hiSGjU96AQgwYGusRCGQgD6t2tbP4g%2FTXe3znGr6753NgpgMx5rQJR00ixOB9Cgp7TDjvuht%2Bw8pjSBl8W2kVVetLntSCIouTms6WQi6aIVO127odXWc%2FIc%2FH%2Fl28f%2BKp4rNUVxQu3rTStCrtE5XOhqi49mGh0jFQeaB5MIK0CLxCQcbNKPpOxLBjgHCxU4k%2FERTyNKUkpQgwWOwFKE1RMuSPGCXwxIigNaTV4WNwN8Qgy5QvR5AFkSx8GJCODmTLW0BkZ6dEep9EbkikAm09ke5BEanGPbt56UzVZMIk4FlpRSJKBoTy7AyRpChVFdk0YzB%2BN4uae3Qwd4Wc7bj7Rq79idymyG2aL7r%2BYSG3IF8siDH2QLX9oSTAeVgi%2BffDXbE7ivrHf%2Fv65pgpPTMyVm6wx4ijo%2FKF%2FeF4ekw4ai5by%2Ba2cfQ3xfGwjm9q3Kty0jHKEKuIKrErEeSSYuMDI1ETYAjEaykKWE5hVjXLU0yAbD%2FHZ4BJHhbM0%2FFxYupa9p4x9VqG2T4xXU3fWkzV6eNQMDWPjkt2zYQwNECBSky1M2SXFtFoW335%2Fxu3qiD1KLnrOLvjrmnfhk7zit5MrP%2Ba33uv7PLVbR4vdgOSMNlDyxaV4oudAjEhCVQyg8Q5HraIpiJuFs2FZrcWh8luQFSjnAFxKVU1m0EE%2Bdqm9jy1Px4jdZ7v75m6o%2FpOekjULYdpA%2BjsHUG3sHPzyHhLFkZBH7xArHsOYDRM%2BHPA7cWTWqcrYp%2Fvj%2FhMVsQoDMsggRn6AV4KfcL0KUEJK6bidRvexQIHLoGpukaUyhrV5d2s25YH91IYm9ZJx1U3nxubXqq7E9Opddlzn1vbugIyGGSQGZ6rxvTrztzvV9WWRm8N8x%2FE74pz3m8AXLzKJwumMw0kIkuDzJnbPdrW3O3wmvauY8%2BFYDmCrQakeQJ%2Bhtmfubx465YX69S3NQ%2FY21lsdKVNe1eLjZmt3ZXJl8hWQPmFQlggpYQbM244V4bjaUTil5yP9F331ur%2BrFg3%2BHKg1je5NM27mnCtiAnz%2BJax3i2Ng81WkRW5nX3iaY7xF12Dtz0zu%2Bt8VHZnGw7bIL0eEDoBNDQSbHXuXXlrWvAUpzwOtp%2BPf4TP5lbUzgKPbSkf58X6d0UlkfWPs5zLnw%3D%3D)
+## Common Procedures
+
+### How to sign up your email account
+
+1. Click hyperlink above Login Form: [If you are a new user, sign up first](https://test.brightlightventuresph.com/sign_up) .
+
+2. Fill up all of the fields in the Sign-up form with correct values;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/2.SignUpForm.png)
+
+3. Put check mark in the checkbox: "*Agree with our Terms and Conditions?" and then press SIGN-UP button appeared;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/3.SignUpForm2.png)
+
+*After pressing the button you will see the message box below. Press OK button if with no problem;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/4.SignUpFomConfirmation.png)
+
+4. You will be redirected the following page;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/5.VerifyAccount.png)
+
+5. On the other hand you will receive OTP; One Time Password mail in the inbox of the email account that you provided in the Sign-up Form. Provide the OTP indicated in the text body of the email message in the page correctly and then press VERIFY button to verify your email account.
+
+6. If you have already done successfully, you will receive the email like below in the inbox of your email account;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/7.UserRegistrationSuccessMail.png)
+
+**Now you can log in the system by providing the email accnout and the password.*
+
+
+### How to log in the system
+
+1. Go to the site URL: https://test.brightlightventuresph.com/ .
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/1.LogInForm.png)
+
+2. Provide correct UserName and Password.
+
+3. Press Login button.
+
 ## For Truckers
 
 ## For Shipping Lines
