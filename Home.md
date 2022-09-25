@@ -46,4 +46,26 @@
 
 ## For Truckers
 
+1. First of all send an email to your shipping line with the following information included in the text body;
+
+[Return Container Information]
+
+- Container Number
+- Container Size * "20" or "40"
+- Container Type * "Dry", "Flat Rack", "High Cube", "Open Top" or "Reefer"
+- Container Class * "A", "B" or "C"
+- Destination * "Empty Pool", "PUDO" or "IRS CY"
+
+2. Wait for the OTP; One Time Password mail with URL to the container picture taking web page from your shipping line.
+
 ## For Shipping Lines
+
+1. After receiving the Return Container Information Email from the trucker go to the web site;
+
+URL: https://test.brightlightventuresph.com/containers
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/ShippingLines/ContainerEncode.png)
+
+2. Encode information given by the trucker through the email correctly on the form and then press SAVE & SEND button to save the information in the system database and send OTP Mail for taking picture to the trucker;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/ShippingLines/OtpMailForTakingPicture.png)
