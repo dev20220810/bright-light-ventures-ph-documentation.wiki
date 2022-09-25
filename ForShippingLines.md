@@ -1,3 +1,7 @@
+# Encode Return Container Information
+
+**After the trucker sent the email*
+
 1. After receiving the Return Container Information Email from the trucker go to the web site;
 
 URL: https://test.brightlightventuresph.com/containers
