@@ -4,9 +4,39 @@
 [Return Container Information]
 
 - Container Number
-- Container Size * "20" or "40"
-- Container Type * "Dry", "Flat Rack", "High Cube", "Open Top" or "Reefer"
-- Container Class * "A", "B" or "C"
-- Destination * "Empty Pool", "PUDO" or "IRS CY"
+
+- Container Size
+
+|Size Options|
+|------------|
+|20|
+|40|
+
+- Container Type
+
+|Type Options|
+|------------|
+|Dry|
+|Flat Rack|
+|High Cube|
+|Open Top|
+|Reefer|
+
+- Container Class
+
+|Class Options|
+|-------------|
+|A|
+|B|
+|C|
+
+- Destination
+
+|Destination Options|
+|-------------------|
+|Empty Pool|
+|PUDO|
+|IRS CY|
+
 
 2. Wait for the OTP; One Time Password mail with URL to the container picture taking web page from your shipping line.
