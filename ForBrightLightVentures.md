@@ -37,3 +37,7 @@ https://test.brightlightventuresph.com/transactions
 1. If the picture is ok, change the status to "Finished"(green-colored checkmark icon). If it is NOT ok, repeat the previous pending process again;
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/BrightLight/ForwardPictures%232.png)
+
+2. If everything is ok, press the button: "SEND TO SHIPPING LINE".
+
+3. 
