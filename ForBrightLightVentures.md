@@ -40,4 +40,4 @@ https://test.brightlightventuresph.com/transactions
 
 2. If everything is ok, press the button: "SEND TO SHIPPING LINE".
 
-3. 
+**After that the Shipping Line will receive a notification email message.*
