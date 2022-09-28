@@ -49,7 +49,13 @@
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/OtpInput.png)
 
-2. After the successful log-in you will see the following page;
+# Online Payment
+
+**Before going to the next process pay the fee online through Dragonpay...*
+
+# Redirected to Picture Taking & Uploading Page
+
+1. After the successful log-in you will see the following page;
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/TakePicture%231.png)
 
@@ -57,9 +63,9 @@
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/TakePicture%232.png)
 
-3. Click each File Input Slot to take and upload the picture.
+2. Click each File Input Slot to take and upload the picture.
 
-4. After finishing take and upload all of the pictures you will see green-colored "SUBMIT PICTURES" button at the bottom of the page. Press it to send those pictures to Bright Light Ventures Inc.;
+3. After finishing take and upload all of the pictures you will see green-colored "SUBMIT PICTURES" button at the bottom of the page. Press it to send those pictures to Bright Light Ventures Inc.;
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/TakePicture%233.png)
 
