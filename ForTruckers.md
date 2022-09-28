@@ -62,3 +62,21 @@
 4. After finishing take and upload all of the pictures you will see green-colored "SUBMIT PICTURES" button at the bottom of the page. Press it to send those pictures to Bright Light Ventures Inc.;
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/TakePicture%233.png)
+
+# Delete and resend pending picture(s)
+
+**After received "Resend Some Pictures" mail log-in the system and then delete and resent those pictures again...;*
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/ResendSomePicturesMail.png)
+
+1. Delete pending picture(s) by clicking delete icon beside them;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/DeletePendingPicture(s).png)
+
+2. After that image uploading slot(s) will appear. Click, take picture and send it;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/UploadImage(s)Again.png)
+
+3. Go to the bottom of the page. You will find "SUBMIT PICTURES" button. Press it to send those pictures to BrightLightVentures again;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/Trucker/SubmitPicture(s)Again.png)
