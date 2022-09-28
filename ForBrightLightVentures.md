@@ -27,3 +27,13 @@ https://test.brightlightventuresph.com/transactions
 **Note---After clicked the button the following email will be sent to the trucker;*
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/BrightLight/PictureSubmittedMail.png)
+
+# Verify Picture(s) Again
+
+**After received the following massage go to the web page and then check the picture(s) again;*
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/BrightLight/PictureSubmittedMail.png)
+
+1. If the picture is ok, change the status to "Finished"(green-colored checkmark icon). If it is NOT ok, repeat the previous pending process again;
+
+![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/BrightLight/ForwardPictures%232.png)
