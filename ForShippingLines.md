@@ -4,7 +4,7 @@
 
 1. After receiving the Return Container Information Email from the trucker go to the web site;
 
-URL: https://test.brightlightventuresph.com/containers
+URL: https://brightlightventuresph.com/containers
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/ShippingLines/ContainerEncode.png)
 
