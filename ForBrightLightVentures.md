@@ -2,7 +2,7 @@
 
 1. Go to the web site and then point the following URL;
 
-https://test.brightlightventuresph.com/transactions
+https://brightlightventuresph.com/transactions
 
 **Note---If you are not logged-in, you will be redirected to log-in page. After logged-in go to the transaction page.*
 
