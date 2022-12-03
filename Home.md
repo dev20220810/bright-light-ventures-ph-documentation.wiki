@@ -2,7 +2,7 @@
 
 ## Site URL
 
-https://test.brightlightventuresph.com/
+https://brightlightventuresph.com/
 
 ## Index
 
