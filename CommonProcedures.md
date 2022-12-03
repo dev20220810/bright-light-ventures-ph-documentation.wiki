@@ -4,7 +4,7 @@
 
 **Memo---If you are the trucker and forget the first OTP, you can reset the OTP registered in our users table by implementing Reset Password Procedure.*
 
-1. Click hyperlink above Login Form: [If you are a new user, sign up first](https://test.brightlightventuresph.com/sign_up) .
+1. Click hyperlink above Login Form: [If you are a new user, sign up first](https://brightlightventuresph.com/sign_up) .
 
 2. Fill up all of the fields in the Sign-up form with correct values;
 
@@ -33,7 +33,7 @@
 
 # How to log in the system
 
-1. Go to the site URL: https://test.brightlightventuresph.com/ .
+1. Go to the site URL: https://brightlightventuresph.com/ .
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/1.LogInForm.png)
 
