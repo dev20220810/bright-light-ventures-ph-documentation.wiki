@@ -1,8 +1,5 @@
 # Instruction Video for truckers
 
-  <video src="https://github.com/dev20220810/bright-light-ventures-ph-documentation/blob/main/trucker's%20view.mp4" controls="controls" muted="muted" class="d-block rounded-bottom-2 width-fit" style="max-height:640px;">
-
-  </video>
 
 # Send an email with Return Container Information to Shipping Line
 
