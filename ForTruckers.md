@@ -1,6 +1,6 @@
 # Instruction Video for truckers
 
-[![Now in Android: 55](https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg)](https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")
+
 
 # Send an email with Return Container Information to Shipping Line
 
