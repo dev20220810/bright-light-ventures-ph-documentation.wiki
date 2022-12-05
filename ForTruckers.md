@@ -1,5 +1,3 @@
-# Instruction Video for truckers
-
 # Send an email with Return Container Information to Shipping Line
 
 1. First of all send an email to your shipping line with the following information included in the text body;
